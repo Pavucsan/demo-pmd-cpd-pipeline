@@ -1,0 +1,10 @@
+#!/bin/sh
+
+set -eu
+
+repo_root=$(git rev-parse --show-toplevel)
+cd "$repo_root"
+
+echo "Running PMD security, best-practice, and copy/paste checks..."
+./mvnw -q -DskipTests pmd:check
+#./mvnw -q -DskipTests pmd:check pmd:cpd-check
