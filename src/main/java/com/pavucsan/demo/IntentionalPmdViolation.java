@@ -17,5 +17,8 @@ public final class IntentionalPmdViolation {
         System.out.println("PMD should report this unused private method");
     }
 
+    private void neverCalled6() {
+        System.out.println("PMD should report this unused private method");
+    }
 }
 
